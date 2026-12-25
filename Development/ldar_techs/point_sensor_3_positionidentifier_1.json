@@ -1,0 +1,38 @@
+{
+  "ophrs": {
+    "begin": 0,
+    "end": 24
+  },
+  "op_envelope": {
+    "wind speed": {
+      "min": 0,
+      "max": 10
+    },
+    "temperature": {
+      "min": -40,
+      "max": 50
+    }
+
+  },
+  "sensor_count": 3,
+  "sensor_positions": [
+    [
+        0,
+        0,
+        2
+    ],
+    [
+        30.0,
+        0,
+        2
+    ],
+    [
+        60.0,
+        0,
+        2
+    ]
+],
+
+  "sensor_detection_threshold_ppb": 1000,
+  "verbose_debug": true
+}

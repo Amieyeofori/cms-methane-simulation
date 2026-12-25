@@ -1,0 +1,41 @@
+{
+  "spectrometer_count": 1,
+  "sensor_count": 1,
+  "spectrometer_height_m": 5.0,
+  "beam_count": 16,
+  "beam_directions_deg": [11, 39, 45, 73, 90, 120, 150, 180, 200, 225, 250, 270, 290, 315, 330, 360],
+
+  "beam_length_strategy": "adaptive",
+  "beam_length_factor": 1.0,
+
+  "detection_threshold_ppb": 10.0,
+  "integration_segments_per_meter": 0.1,
+  "measurement_precision_ppb": 3.0,
+
+  "spectrometer_positions": [[0, 0, 5.0]],
+  "sensor_positions": [[37.5, 37.5, 5.0]],
+  "retroreflector_positions": [
+    [10.0, 10.0, 5.0],
+    [20.0, 30.0, 5.0],
+    [40.0, 40.0, 5.0],
+    [50.0, 60.0, 5.0],
+    [60.0, 20.0, 5.0],
+    [30.0, 50.0, 5.0],
+    [65.0, 45.0, 5.0],
+    [45.0, 65.0, 5.0],
+    [15.0, 50.0, 5.0],
+    [55.0, 15.0, 5.0],
+    [25.0, 70.0, 5.0],
+    [70.0, 25.0, 5.0],
+    [35.0, 60.0, 5.0],
+    [60.0, 35.0, 5.0],
+    [20.0, 55.0, 5.0],
+    [55.0, 20.0, 5.0]
+  ],
+
+  "ophrs": { "begin": 0, "end": 24 },
+  "op_envelope": {
+    "wind_speed": { "min": 0.8, "max": 20 },
+    "temperature": { "min": -40, "max": 60 }
+  }
+}

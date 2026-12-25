@@ -1,0 +1,39 @@
+{
+  "sensor_count": 4,
+  "sensor_positions": [
+    [0, 75, 5],
+    [75, 0, 5],
+    [0, 0, 5],
+    [75, 75, 5]
+  ],
+  "camera_orientations": [
+    [0, 0, 225],
+    [0, 0, 45],
+    [0, 0, 315],
+    [0, 0, 135]
+  ],
+  "image_resolution": [640, 480],
+  "field_of_view": 46,
+  "detection_range": 100,
+  "pixel_threshold_ppb_m": 100.0,
+  "sensor_detection_threshold_ppb_m": 100.0,
+  "plume_area_threshold": 50,
+  "detection_confidence_threshold": 0.7,
+  "gaussian_blur_kernel": 5,
+  "morphological_kernel_size": 3,
+  "temporal_smoothing_window": 3,
+  "ophrs": {
+    "begin": 0,
+    "end": 24
+  },
+  "op_envelope": {
+    "wind_speed": {
+      "min": 0,
+      "max": 10
+    },
+    "temperature": {
+      "min": -2,
+      "max": 32
+    }
+  }
+}

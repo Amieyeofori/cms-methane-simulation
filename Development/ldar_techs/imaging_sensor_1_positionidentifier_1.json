@@ -1,0 +1,22 @@
+{
+  "camera_count": 1,
+  "camera_positions": [[50.0, 50.0, 10.0]],
+  "camera_orientations_deg": [90],
+
+  "fov_deg": 60,
+  "image_resolution": [64, 64],
+  "pixel_size_m": 1.0,
+
+  "detection_threshold_ppb": 10.0,
+  "measurement_precision_ppb": 2.5,
+  "sensor_height_m": 10.0,
+
+  "rendering_method": "slice",
+  "slice_height_m": 1.5,
+
+  "ophrs": { "begin": 0, "end": 24 },
+  "op_envelope": {
+    "wind_speed": { "min": 0.8, "max": 20 },
+    "temperature": { "min": -40, "max": 60 }
+  }
+}
